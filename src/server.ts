@@ -13,6 +13,7 @@ export function createTimeServer(clock: Clock = () => Date.now()): Server {
       "Cache-Control": "no-store",
       "Content-Length": Buffer.byteLength(body),
       "Content-Type": "text/plain; charset=utf-8",
+      "Access-Control-Allow-Origin": "*",
     });
     response.end(body);
   });
